@@ -1,1 +1,1 @@
-# hand-typing
+# hand-gesture
