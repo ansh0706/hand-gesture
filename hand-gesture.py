@@ -8,7 +8,7 @@ import pyautogui
 
 # Nome e versão do programa
 #==========================
-nome_prog = "hand-typing"
+nome_prog = "hand-gesture"
 ver = "1.0"
 
 mp_drawing = mp.solutions.drawing_utils
