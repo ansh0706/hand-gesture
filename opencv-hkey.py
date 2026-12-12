@@ -8,7 +8,7 @@ import pyautogui
 
 # Nome e versão do programa
 #==========================
-nome_prog = "hand-gesture"
+nome_prog = "opencv-hkey"
 ver = "1.0"
 
 mp_drawing = mp.solutions.drawing_utils
