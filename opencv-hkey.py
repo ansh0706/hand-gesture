@@ -198,6 +198,6 @@ if __name__ == "__main__":
         sistema.executar()
         
     except KeyboardInterrupt:
-        print(f"\nObrigado por usar o {nome_prog} v{ver}!")
+        print(f"\nAté mais!"!")
 
 
